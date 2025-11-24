@@ -1,13 +1,3 @@
-# count = 0
-# while count >= 10:
-#     print(count)
-#     count =+ 1
-#
-# else:
-#     print("Count is not less equal 10")
-
-
-
 items = [4, 8, 9, 7, 1]
 
 term = int(input("Enter Search Term: "))
