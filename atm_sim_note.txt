@@ -1,0 +1,92 @@
+Step 1: Before Loop Starts
+
+Python creates a variable attempts and sets it to 0.
+
+It checks the loop condition: attempts < 3.
+→ 0 < 3 is True, so it enters the loop.
+
+🔹 Step 2: First Attempt
+
+Python runs login().
+→ Suppose user enters wrong PIN.
+→ login() returns False.
+
+result now holds False.
+
+Python checks:
+
+if result == True:  # is False == True?
+
+
+→ No, it’s not.
+So it goes to the else: part.
+
+Adds 1 to attempts → now attempts = 1.
+
+Prints: “You have 2 attempts left.”
+
+Then the loop goes back to the top.
+
+🔹 Step 3: Second Attempt
+
+Checks attempts < 3 → 1 < 3 → True, so it runs again.
+
+Calls login().
+→ User still wrong → returns False.
+
+Adds 1 → attempts = 2.
+
+Prints: “You have 1 attempt left.”
+
+Loop goes again.
+
+🔹 Step 4: Third Attempt
+
+attempts < 3 → 2 < 3 → True.
+
+Calls login().
+→ User wrong again → returns False.
+
+Adds 1 → attempts = 3.
+
+Prints: “You have 0 attempts left.”
+
+Now the loop goes back to the top — but this time:
+attempts < 3 → 3 < 3 → False.
+
+So Python exits the loop and continues downward.
+
+🔹 Step 5: After the Loop
+
+Once the loop ends, Python executes the next line after it:
+
+print("Card Blocked")
+
+
+That’s when the ATM says:
+“Card Blocked.”
+
+🧩 Step 6: What If Login Succeeds?
+
+Let’s say the second attempt is successful:
+
+On the second loop, result is True.
+
+Python enters the if block:
+
+print("Welcome to SparkleBank")
+break
+
+
+It prints the welcome message.
+
+Then break immediately stops the loop.
+
+Since we stopped early, print("Card Blocked") at the end never runs (because they logged in successfully).
+
+💡 Key Takeaways
+
+✅ You only call login() once per loop.
+✅ You only increase attempts if login fails.
+✅ break exits the loop early when login succeeds.
+✅ “Card Blocked” runs only after 3 failed tries.
