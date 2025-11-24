@@ -1,3 +1,5 @@
+# === LINEAR SEARCH ===
+
 items = [4, 8, 9, 7, 1]
 
 term = int(input("Enter Search Term: "))
